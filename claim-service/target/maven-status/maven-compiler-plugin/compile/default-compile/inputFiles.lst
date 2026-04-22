@@ -1,0 +1,11 @@
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\exception\GlobalExceptionHandler.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\dto\ClaimStatusUpdateRequest.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\client\AiChatClient.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\dto\ClaimCreateRequest.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\config\RedisConfig.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\entity\ClaimStatus.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\entity\ClaimCase.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\service\ClaimService.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\repository\ClaimCaseRepository.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\controller\ClaimController.java
+C:\Users\zoupa\Desktop\insurance\claim-service\src\main\java\com\insurance\claim\ClaimServiceApplication.java

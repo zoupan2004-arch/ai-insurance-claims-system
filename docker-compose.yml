@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: insurance-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: insurance_user
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./deploy/mysql/init:/docker-entrypoint-initdb.d
+
+  redis:
+    image: redis:7.2
+    container_name: insurance-redis
+    ports:
+      - "6379:6379"
+
+  mongodb:
+    image: mongo:7.0
+    container_name: insurance-mongodb
+    environment:
+      MONGO_INITDB_DATABASE: insurance_chat
+    ports:
+      - "27017:27017"

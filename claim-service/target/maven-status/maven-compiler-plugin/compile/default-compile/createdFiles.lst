@@ -1,0 +1,11 @@
+com\insurance\claim\entity\ClaimStatus.class
+com\insurance\claim\repository\ClaimCaseRepository.class
+com\insurance\claim\config\RedisConfig.class
+com\insurance\claim\service\ClaimService.class
+com\insurance\claim\controller\ClaimController.class
+com\insurance\claim\dto\ClaimCreateRequest.class
+com\insurance\claim\client\AiChatClient.class
+com\insurance\claim\ClaimServiceApplication.class
+com\insurance\claim\exception\GlobalExceptionHandler.class
+com\insurance\claim\dto\ClaimStatusUpdateRequest.class
+com\insurance\claim\entity\ClaimCase.class

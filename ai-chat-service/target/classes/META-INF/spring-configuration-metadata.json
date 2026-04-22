@@ -1,0 +1,80 @@
+{
+  "groups": [
+    {
+      "name": "ai",
+      "type": "com.insurance.aichat.config.AiModelProperties",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties"
+    },
+    {
+      "name": "ai.qwen",
+      "type": "com.insurance.aichat.config.AiModelProperties$Qwen",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties",
+      "sourceMethod": "getQwen()"
+    },
+    {
+      "name": "ai.rag",
+      "type": "com.insurance.aichat.config.AiModelProperties$Rag",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties",
+      "sourceMethod": "getRag()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "ai.qwen.api-key",
+      "type": "java.lang.String",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen"
+    },
+    {
+      "name": "ai.qwen.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen"
+    },
+    {
+      "name": "ai.qwen.chat-model",
+      "type": "java.lang.String",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen"
+    },
+    {
+      "name": "ai.qwen.embedding-dimensions",
+      "type": "java.lang.Integer",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen",
+      "defaultValue": 256
+    },
+    {
+      "name": "ai.qwen.embedding-model",
+      "type": "java.lang.String",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen"
+    },
+    {
+      "name": "ai.qwen.temperature",
+      "type": "java.lang.Double",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Qwen",
+      "defaultValue": 0.2
+    },
+    {
+      "name": "ai.rag.chunk-overlap",
+      "type": "java.lang.Integer",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Rag",
+      "defaultValue": 90
+    },
+    {
+      "name": "ai.rag.chunk-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Rag",
+      "defaultValue": 520
+    },
+    {
+      "name": "ai.rag.rebuild-on-startup",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Rag",
+      "defaultValue": true
+    },
+    {
+      "name": "ai.rag.top-k",
+      "type": "java.lang.Integer",
+      "sourceType": "com.insurance.aichat.config.AiModelProperties$Rag",
+      "defaultValue": 5
+    }
+  ],
+  "hints": []
+}

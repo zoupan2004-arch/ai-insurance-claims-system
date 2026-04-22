@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能理赔系统</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page">
+    <aside class="hero">
+        <div class="badge">AI Claims Platform</div>
+        <h1>AI智能理赔系统</h1>
+        <p>集成用户中心、智能理赔、千问大模型、RAG 检索增强、MongoDB 聊天记录、Redis 缓存和 MySQL 业务存储。</p>
+        <div class="tips">
+            <div>1. 先注册或登录，获取当前用户身份</div>
+            <div>2. 提交理赔申请，查看 AI 风险评估建议</div>
+            <div>3. 在右侧与 AI 客服对话，并查看参考依据和知识库状态</div>
+        </div>
+    </aside>
+
+    <main class="dashboard">
+        <section class="card">
+            <h2>用户登录</h2>
+            <div class="grid">
+                <input id="username" placeholder="用户名">
+                <input id="password" type="password" placeholder="密码">
+                <input id="realName" placeholder="真实姓名">
+                <input id="phone" placeholder="手机号">
+            </div>
+            <div class="actions">
+                <button onclick="registerUser()">注册</button>
+                <button class="secondary" onclick="loginUser()">登录</button>
+            </div>
+            <div id="userInfo" class="result"></div>
+        </section>
+
+        <section class="card">
+            <h2>理赔申请</h2>
+            <div class="grid">
+                <input id="policyNo" placeholder="保单号">
+                <input id="claimType" placeholder="理赔类型，如医疗/车险">
+                <input id="amount" type="number" placeholder="理赔金额">
+                <textarea id="description" placeholder="事故描述"></textarea>
+            </div>
+            <div class="actions">
+                <button onclick="submitClaim()">提交理赔</button>
+                <button class="secondary" onclick="loadClaims()">刷新理赔列表</button>
+                <button class="secondary" onclick="loadSummary()">统计概览</button>
+            </div>
+            <div id="summary" class="result"></div>
+            <div id="claims" class="list"></div>
+        </section>
+
+        <section class="card">
+            <div class="section-head">
+                <h2>AI 客服</h2>
+                <div id="chatMeta" class="pill">等待对话</div>
+            </div>
+            <div class="chat-box" id="chatHistory"></div>
+            <div class="chat-input">
+                <input id="chatMessage" placeholder="例如：医疗险理赔需要哪些材料？">
+                <button onclick="sendChat()">发送</button>
+                <button class="secondary" onclick="loadChatHistory()">历史</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="section-head">
+                <h2>RAG 调试台</h2>
+                <div id="kbStatus" class="pill">知识库待检查</div>
+            </div>
+            <div class="actions">
+                <button onclick="rebuildKnowledgeBase()">重建知识库</button>
+                <button class="secondary" onclick="clearReferencePanel()">清空参考区</button>
+            </div>
+            <div id="kbResult" class="result"></div>
+            <div class="reference-panel">
+                <h3>参考依据</h3>
+                <div id="references" class="list"></div>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

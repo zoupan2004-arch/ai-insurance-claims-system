@@ -1,0 +1,17 @@
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\service\AiAssistantService.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\config\RedisConfig.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\controller\AiChatController.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\AiChatServiceApplication.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\entity\ChatMessage.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\config\HttpClientConfig.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\service\KnowledgeBaseService.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\service\LocalVectorStoreService.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\model\KnowledgeChunk.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\exception\GlobalExceptionHandler.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\model\KnowledgeSearchResult.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\config\AiModelProperties.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\dto\ChatRequest.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\repository\ChatMessageRepository.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\service\QwenApiClient.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\controller\KnowledgeBaseController.java
+C:\Users\zoupa\Desktop\insurance\ai-chat-service\src\main\java\com\insurance\aichat\service\KnowledgeDocumentLoader.java

@@ -1,0 +1,11 @@
+com\insurance\user\controller\UserController.class
+com\insurance\user\config\RedisConfig.class
+com\insurance\user\dto\RegisterRequest.class
+com\insurance\user\exception\GlobalExceptionHandler.class
+com\insurance\user\repository\UserAccountRepository.class
+com\insurance\user\dto\LoginRequest.class
+com\insurance\user\service\UserService$1.class
+com\insurance\user\service\UserService$LocalToken.class
+com\insurance\user\service\UserService.class
+com\insurance\user\UserServiceApplication.class
+com\insurance\user\entity\UserAccount.class

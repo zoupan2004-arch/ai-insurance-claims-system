@@ -1,0 +1,9 @@
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\dto\RegisterRequest.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\controller\UserController.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\UserServiceApplication.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\repository\UserAccountRepository.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\exception\GlobalExceptionHandler.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\entity\UserAccount.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\config\RedisConfig.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\dto\LoginRequest.java
+C:\Users\zoupa\Desktop\insurance\user-service\src\main\java\com\insurance\user\service\UserService.java
