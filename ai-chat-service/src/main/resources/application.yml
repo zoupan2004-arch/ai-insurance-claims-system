@@ -13,7 +13,7 @@ spring:
 
 ai:
   qwen:
-    api-key: "sk-092e1d729bce40778f416d8e91b09acb"
+    api-key: 
     base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
     chat-model: qwen-plus
     embedding-model: text-embedding-v4
